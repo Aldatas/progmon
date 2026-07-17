@@ -1,0 +1,42 @@
+17/07/2026
+
+I will participate in the openai Hackathon!! yay!!
+
+Already brainstormed a cool idea: 
+"Programmable Guided Meditation with Notes"
+
+PROGMON (PRO G MO N)
+
+Let's ask ChatGPT about this idea with the hackathon info as context.
+I already sketched some architectural decisions for the app during my brainstorming session, might go for react native with expo.
+But maybe we have better options.
+
+
+Ok its a "programmable meditation studio" lol.
+
+My gf heavily criticized it ( ;_;) *sniff* but whatevs
+
+PROGMON // Core Concept // Programmable Guided Meditation with Notes
+
+PROGMON is a programmable meditation studio.
+
+Instead of relying on pre-made guided meditations, users create their own by arranging reusable meditation blocks on a visual timeline.
+
+A meditation consists of blocks such as recorded voice prompts, silence, breathing exercises, bells, and timers. During playback, the meditation engine executes each block sequentially, allowing users to fully immerse themselves in a personalized experience guided by their own voice.
+
+After each meditation, users can optionally record a reflection using text, audio, or speech-to-text, creating a personal history of their practice.
+
+PROGMON is intentionally calm, minimal, and distraction-free. It focuses on giving users complete control over their meditation experience rather than generating content for them.
+
+MVP
+Meditation Library
+Visual Meditation Editor
+Block-based timeline
+Playback Engine
+Voice Recording
+Breathing, Silence, Bell and Timer blocks
+Reflection Journal
+Local-first persistence
+Core Principle
+
+PROGMON is not a meditation content platform. It is a creative tool for designing, practicing, and refining deeply personal meditation experiences.
