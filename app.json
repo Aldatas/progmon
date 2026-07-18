@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "PROGMON",
+    "slug": "progmon",
+    "owner": "czilinski",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "progmon",
+    "userInterfaceStyle": "light",
+    "web": {
+      "output": "static",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow PROGMON to record your personal meditation prompts and reflections.",
+          "enableBackgroundPlayback": false,
+          "enableBackgroundRecording": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4a943db3-534d-4565-af37-62357d1287d6"
+      }
+    }
+  }
+}

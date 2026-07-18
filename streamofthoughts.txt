@@ -40,3 +40,14 @@ Local-first persistence
 Core Principle
 
 PROGMON is not a meditation content platform. It is a creative tool for designing, practicing, and refining deeply personal meditation experiences.
+
+...
+
+18/07/2026
+
+Now let's get Codex to work!
+
+Worked for numerically wonderful 37m and 27s
+
+Created the app and deployed it to eas.
+
